@@ -106,11 +106,11 @@
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B042"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
-    {"id": "EHS_HVBAT_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 4, "unit": "volts" }, "name": "HV battery voltage"}
+    {"id": "EHS_HVBAT_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 4, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B043"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
-    {"id": "EHS_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 250, "div": 40, "add": -1000, "unit": "amps" }, "name": "HV battery current"}
+    {"id": "EHS_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 250, "div": 40, "add": -1000, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B045"}, "freq": 60, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
@@ -264,7 +264,7 @@
   ]},
 { "hdr": "7E0", "dbg": true, "cmd": {"22": "B034"}, "freq": 1,
   "signals": [
-    {"id": "EHS_EO_T", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "EHS_EO_T", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "dbg": true, "cmd": {"22": "B036"}, "freq": 1,
   "signals": [
@@ -272,7 +272,7 @@
   ]},
 { "hdr": "7E0", "dbg": true, "cmd": {"22": "B043"}, "freq": 1,
   "signals": [
-    {"id": "EHS_FUEL_TANK_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel tank level"}
+    {"id": "EHS_FUEL_TANK_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel tank level", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7E0", "dbg": true, "cmd": {"22": "B140"}, "freq": 1,
   "signals": [
