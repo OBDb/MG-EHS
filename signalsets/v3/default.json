@@ -42,6 +42,18 @@
     {"id": "EHS_BCM_TT_RL", "path": "Tires", "fmt": {"bix": 48, "len": 8, "max": 195, "min": -60,           "add": -60, "unit": "celsius"    }, "name": "Rear left tire temperature",   "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "EHS_BCM_TT_RR", "path": "Tires", "fmt": {"bix": 56, "len": 8, "max": 195, "min": -60,           "add": -60, "unit": "celsius"    }, "name": "Rear right tire temperature",  "suggestedMetric": "rearRightTireTemperature"}
   ]},
+{ "hdr": "745", "rax": "74D", "dbg": true, "cmd": {"22": "B013"}, "freq": 5,
+  "signals": [
+    {"id": "EHS_UNLOCKED", "path": "Doors", "fmt": {"bix": 31, "len": 1, "max": 1, "unit": "yesno" }, "name": "Vehicle unlocked"}
+  ]},
+{ "hdr": "750", "rax": "758", "dbg": true, "cmd": {"22": "E00F"}, "freq": 10,
+  "signals": [
+    {"id": "EHS_BLOWER", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Blower speed"}
+  ]},
+{ "hdr": "750", "rax": "758", "dbg": true, "cmd": {"22": "E01B"}, "freq": 10,
+  "signals": [
+    {"id": "EHS_AAT_ATC", "path": "Climate", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Ambient temperature, climate control"}
+  ]},
 { "hdr": "7DF", "rax": "7EC", "cmd": {"22": "B001"}, "freq": 180, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "EHS_EVCC_CURRENT", "path": "Battery.EVCC", "fmt": { "len": 16, "max": 250, "div": 5, "add": -409.6, "unit": "amps" }, "name": "Current"}
