@@ -10,5 +10,5 @@ test_cases:
     EHS_HVBAT_CURRENT: 4.8
   response: 7ED0562B0439D00
 - expected_values:
-    EHS_HVBAT_CURRENT: 94.9
-  response: 7ED0562B043AB14
+    EHS_HVBAT_CURRENT: 107.375
+  response: 7ED0562B043AD07
