@@ -2,7 +2,7 @@ command_id: 7DF.7ED.22B043
 test_cases:
 - expected_values:
     EHS_HVBAT_CURRENT: 0
-  response: 7ED0562B0439530
+  response: 7ED0562B0439221
 - expected_values:
     EHS_HVBAT_CURRENT: 0
   response: 7ED0562B0439B00
