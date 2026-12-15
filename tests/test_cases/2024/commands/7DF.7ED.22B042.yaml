@@ -1,8 +1,8 @@
 command_id: 7DF.7ED.22B042
 test_cases:
 - expected_values:
-    EHS_HVBAT_VOLTAGE: 310.75
-  response: 7ED0562B04204DB
+    EHS_HVBAT_VOLTAGE: 308.75
+  response: 7ED0562B04204D3
 - expected_values:
     EHS_HVBAT_VOLTAGE: 319.75
   response: 7ED0562B04204FF
