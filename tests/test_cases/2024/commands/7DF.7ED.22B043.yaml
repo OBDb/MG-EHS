@@ -5,10 +5,10 @@ test_cases:
   response: 7ED0562B0439221
 - expected_values:
     EHS_HVBAT_CURRENT: 0
-  response: 7ED0562B0439B00
+  response: 7ED0562B0439AFF
 - expected_values:
     EHS_HVBAT_CURRENT: 0
-  response: 7ED0562B0439BFF
+  response: 7ED0562B0439B00
 - expected_values:
     EHS_HVBAT_CURRENT: 107.375
   response: 7ED0562B043AD07
